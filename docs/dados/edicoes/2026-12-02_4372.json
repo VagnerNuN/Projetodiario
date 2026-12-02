@@ -1,0 +1,24 @@
+{
+ "edicao": {
+  "id": 116205,
+  "numero": "4372",
+  "data": "2026-12-02",
+  "publicado_em": null,
+  "extra": false,
+  "url_pdf": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=269&i=publicado_116205_2026-12-01_v1p1.pdf"
+ },
+ "total_paginas": 1,
+ "atos": [],
+ "resumo": null,
+ "resumo_origem": null,
+ "processado_em": "2026-12-02T04:11:15-04:00",
+ "conferencia": {
+  "site": 1,
+  "robo": 0,
+  "faltando": [
+   "B17973E5"
+  ],
+  "sobrando": [],
+  "em": "2026-12-02T04:11-04:00"
+ }
+}
