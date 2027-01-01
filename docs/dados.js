@@ -1,1 +1,1 @@
-window.BRIEFING = {"atualizado_em": "2026-12-31T14:02-04:00", "edicoes": []};
+window.BRIEFING = {"atualizado_em": "2026-12-31T23:01-04:00", "edicoes": []};
